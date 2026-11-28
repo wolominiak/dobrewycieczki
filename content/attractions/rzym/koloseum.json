@@ -1,0 +1,34 @@
+{
+  "slug": "koloseum",
+  "name": "Koloseum",
+  "alt": "Colosseo, Forum Romanum, Palatyn",
+  "city": "rzym",
+  "category": "zabytki",
+  "lead": "Jeden bilet obejmuje Koloseum, Forum Romanum i Palatyn. Oficjalnie kosztuje 18 € i wyprzedaje się szybko, dlatego warto porównać oferty pośredników.",
+  "duration": "3-4 godziny z Forum i Palatynem",
+  "official": { "price": 18, "note": "16 € + 2 € opłaty rezerwacyjnej, bilet 24h z Forum Romanum i Palatynem", "url": "https://ticketing.colosseo.it/en/", "checked": "2026-11" },
+  "free": "Pierwsza niedziela miesiąca (bez rezerwacji, długie kolejki)",
+  "body": [
+    "Podstawowy bilet 24h daje jedno wejście do Koloseum (pierwszy i drugi poziom trybun) oraz jedno wejście na teren Forum Romanum i Palatynu. Arena i podziemia są w droższych biletach Full Experience albo w wycieczkach z przewodnikiem.",
+    "Oficjalna sprzedaż rusza 30 dni przed datą wizyty i wejście jest na konkretną godzinę. Jeśli na Twój dzień nie ma już miejsc, pośrednicy mają własne pule biletów, zwykle z audioprzewodnikiem albo przewodnikiem w cenie."
+  ],
+  "tips": [
+    "Zacznij od Koloseum rano, a Forum i Palatyn zostaw na popołudnie. Bilet działa 24 godziny.",
+    "Podziemia i arena są tylko w biletach Full Experience lub na wycieczkach. Zwykły bilet ich nie obejmuje.",
+    "W czwartki wieczorem bywają nocne wejścia z osobnym biletem."
+  ],
+  "offers": [
+    { "source": "gyg", "type": "bilet", "title": "Bilet z wejściem na godzinę, często z audioprzewodnikiem", "query": "Koloseum bilet", "perks": ["bezpłatne anulowanie", "audioprzewodnik"] },
+    { "source": "gyg", "type": "wycieczka", "title": "Zwiedzanie z przewodnikiem, także po polsku", "query": "Koloseum przewodnik po polsku", "perks": ["przewodnik", "polski"] },
+    { "source": "gyg", "type": "wycieczka", "title": "Podziemia i arena z przewodnikiem", "query": "Koloseum podziemia arena", "perks": ["podziemia", "arena"] },
+    { "source": "tiqets", "type": "bilet", "title": "Bilety mobilne do Koloseum", "query": "Koloseum", "perks": ["bilet w telefonie"] },
+    { "source": "klook", "type": "bilet", "title": "Bilety i wycieczki do Koloseum", "query": "Colosseum" },
+    { "source": "wegotrip", "type": "audio", "title": "Audioprzewodnik po starożytnym Rzymie", "query": "Colosseum", "perks": ["zwiedzanie we własnym tempie"] }
+  ],
+  "faq": [
+    { "q": "Ile kosztuje bilet do Koloseum?", "a": "Oficjalnie 18 € (16 € + 2 € opłaty rezerwacyjnej). Bilet obejmuje też Forum Romanum i Palatyn. Bilety z przewodnikiem lub do podziemi są droższe." },
+    { "q": "Czy bilet do Koloseum obejmuje Forum Romanum?", "a": "Tak. Podstawowy bilet 24h daje jedno wejście do Koloseum i jedno na teren Forum Romanum i Palatynu." },
+    { "q": "Co zrobić, gdy bilety są wyprzedane?", "a": "Sprawdź pośredników z listy powyżej. Mają własne pule biletów, zwykle w pakiecie z audioprzewodnikiem lub przewodnikiem, dlatego są droższe od oficjalnych." }
+  ],
+  "guide": "https://lecimynawakacje.pl/wakacje/wlochy/atrakcje/koloseum/"
+}

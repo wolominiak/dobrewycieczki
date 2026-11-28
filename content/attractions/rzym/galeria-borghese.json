@@ -1,0 +1,29 @@
+{
+  "slug": "galeria-borghese",
+  "name": "Galeria Borghese",
+  "alt": "Galleria Borghese, Bernini, Caravaggio",
+  "city": "rzym",
+  "category": "muzea",
+  "lead": "Bernini i Caravaggio w jednym niewielkim pałacu. Rezerwacja jest obowiązkowa, wejście na dwugodzinne tury, a bilety znikają szybko.",
+  "duration": "2 godziny (stały czas wizyty)",
+  "official": { "price": 18, "note": "16 € + 2 € obowiązkowej rezerwacji, wejście na 2-godzinną turę", "url": "https://galleriaborghese.cultura.gov.it/en/", "checked": "2026-11" },
+  "free": "Pierwsza niedziela miesiąca, nadal z rezerwacją i opłatą 2 €",
+  "body": [
+    "Do Galerii Borghese nie da się wejść bez rezerwacji. Zwiedza się w turach po dwie godziny, a liczba osób w każdej jest ograniczona, dlatego to często pierwsza wyprzedana atrakcja Rzymu.",
+    "Gdy w oficjalnym systemie nie ma miejsc, pośrednicy oferują bilety z gwarantowaną godziną, zwykle drożej i często z przewodnikiem. Ceny mogą wzrosnąć podczas wystaw czasowych."
+  ],
+  "tips": [
+    "Przyjdź 30 minut przed turą. Trzeba oddać plecaki do szatni.",
+    "Po zwiedzaniu przejdź się po parku Villa Borghese i na taras Pincio."
+  ],
+  "offers": [
+    { "source": "gyg", "type": "bilet", "title": "Bilet z gwarantowaną godziną wejścia", "query": "Galeria Borghese bilet", "perks": ["bezpłatne anulowanie"] },
+    { "source": "gyg", "type": "wycieczka", "title": "Galeria Borghese z przewodnikiem", "query": "Galeria Borghese przewodnik", "perks": ["przewodnik"] },
+    { "source": "tiqets", "type": "bilet", "title": "Bilety mobilne do Galerii Borghese", "query": "Galeria Borghese" },
+    { "source": "klook", "type": "bilet", "title": "Bilety do Galerii Borghese", "query": "Borghese Gallery" }
+  ],
+  "faq": [
+    { "q": "Ile kosztuje bilet do Galerii Borghese?", "a": "Oficjalnie 16 € plus obowiązkowe 2 € rezerwacji, razem 18 €. Ostatnia tura dnia bywa tańsza." },
+    { "q": "Czy można wejść bez rezerwacji?", "a": "Nie. Rezerwacja jest obowiązkowa także dla osób z biletem bezpłatnym." }
+  ]
+}

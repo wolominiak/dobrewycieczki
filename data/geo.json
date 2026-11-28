@@ -1,0 +1,12 @@
+{
+  "countries": [
+    {
+      "slug": "wlochy",
+      "name": "Włochy",
+      "loc": "we Włoszech",
+      "regions": [
+        { "slug": "lacjum", "name": "Lacjum", "loc": "w Lacjum" }
+      ]
+    }
+  ]
+}

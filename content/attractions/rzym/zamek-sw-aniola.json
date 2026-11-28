@@ -1,0 +1,25 @@
+{
+  "slug": "zamek-sw-aniola",
+  "name": "Zamek św. Anioła",
+  "alt": "Castel Sant'Angelo, Mauzoleum Hadriana",
+  "city": "rzym",
+  "category": "widoki",
+  "lead": "Mauzoleum Hadriana zamienione w twierdzę papieży. Najlepszy widok na Watykan i Tybr ma taras na samej górze.",
+  "duration": "1,5-2 godziny",
+  "body": [
+    "Zamek stoi kilka minut spacerem od Watykanu, więc łatwo połączyć go z Bazyliką św. Piotra tego samego dnia. Trasa prowadzi przez wszystkie poziomy, od rampy rzymskiego mauzoleum po papieskie apartamenty i Taras Anioła.",
+    "Z biletem do zamku można też bezpłatnie zwiedzić dwa mniejsze muzea Rzymu (Casa Museo Boncompagni Ludovisi i Dom-Muzeum Hendrika Andersena) w dniu wizyty i przez dwa kolejne dni. Ceny i godziny otwarcia sprawdź na oficjalnej stronie przed wizytą, bo w 2026 roku się zmieniały."
+  ],
+  "tips": [
+    "Przyjdź pod koniec dnia, żeby zobaczyć zachód słońca z tarasu.",
+    "Do zamku prowadzi Most Aniołów, jedno z najładniejszych miejsc na zdjęcia w Rzymie."
+  ],
+  "offers": [
+    { "source": "gyg", "type": "bilet", "title": "Bilet bez kolejki z audioprzewodnikiem", "query": "Zamek św. Anioła bilet", "perks": ["audioprzewodnik", "bezpłatne anulowanie"] },
+    { "source": "tiqets", "type": "bilet", "title": "Bilet z aplikacją z audioprzewodnikiem", "query": "Castel Sant'Angelo", "perks": ["audioprzewodnik"] },
+    { "source": "klook", "type": "bilet", "title": "Bilety do Zamku św. Anioła", "query": "Castel Sant'Angelo" }
+  ],
+  "faq": [
+    { "q": "Czy Zamek św. Anioła jest połączony z Watykanem?", "a": "Tak, korytarz Passetto di Borgo łączył zamek z Watykanem i służył papieżom jako droga ucieczki. Zwykle nie jest dostępny w standardowym bilecie." }
+  ]
+}

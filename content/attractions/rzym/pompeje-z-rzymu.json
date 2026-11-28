@@ -1,0 +1,27 @@
+{
+  "slug": "pompeje-z-rzymu",
+  "name": "Pompeje z Rzymu",
+  "alt": "wycieczka jednodniowa, Pompeje, Wezuwiusz, Neapol",
+  "city": "rzym",
+  "category": "wycieczki",
+  "lead": "Całodniowa wycieczka z Rzymu do Pompejów. Porównaj zorganizowany wyjazd z przewodnikiem z samodzielnym dojazdem pociągiem.",
+  "duration": "cały dzień (ok. 12 godzin)",
+  "body": [
+    "Pompeje leżą ok. 240 km od Rzymu, dlatego wycieczka zajmuje cały dzień. Zorganizowane wyjazdy obejmują transport, bilet wstępu i przewodnika na miejscu. Często w programie jest też Wezuwiusz, Neapol albo Wybrzeże Amalfi.",
+    "Samodzielnie można dojechać szybkim pociągiem do Neapolu, a dalej koleją podmiejską. Wychodzi taniej przy dobrze zaplanowanych biletach, ale trzeba samemu pilnować przesiadek i kupić bilet do parku archeologicznego."
+  ],
+  "tips": [
+    "Weź wygodne buty, wodę i nakrycie głowy. W Pompejach prawie nie ma cienia.",
+    "Jeśli masz czas na jeden nocleg w Neapolu, zwiedzisz Pompeje bez pośpiechu."
+  ],
+  "offers": [
+    { "source": "gyg", "type": "wycieczka", "title": "Pompeje z Rzymu z transportem i przewodnikiem", "query": "Pompeje z Rzymu", "perks": ["transport", "przewodnik"] },
+    { "source": "gyg", "type": "wycieczka", "title": "Pompeje i Wezuwiusz z Rzymu", "query": "Pompeje Wezuwiusz z Rzymu", "perks": ["transport"] },
+    { "source": "klook", "type": "wycieczka", "title": "Wycieczki do Pompejów z Rzymu", "query": "Pompeii from Rome" },
+    { "source": "wegotrip", "type": "audio", "title": "Audioprzewodnik po Pompejach", "query": "Pompeii", "perks": ["zwiedzanie we własnym tempie"] }
+  ],
+  "faq": [
+    { "q": "Ile trwa wycieczka do Pompejów z Rzymu?", "a": "Zorganizowane wycieczki trwają zwykle ok. 12 godzin, z czego większość to dojazd. Na samo zwiedzanie Pompejów zostaje 2-3 godziny." }
+  ],
+  "guide": "https://lecimynawakacje.pl/wakacje/wlochy/atrakcje/pompeje/"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "rzym",
+  "name": "Rzym",
+  "loc": "w Rzymie",
+  "gen": "Rzymu",
+  "country": "wlochy",
+  "region": "lacjum",
+  "gocity": "https://gocity.com/en/rome",
+  "lead": "Bilety do Koloseum, Watykanu, Panteonu i innych atrakcji Rzymu w jednym miejscu. Cena oficjalna obok ofert GetYourGuide, Tiqets i Klook, żeby było widać, za co dopłacasz.",
+  "intro": [
+    "W Rzymie większość ważnych atrakcji wymaga rezerwacji z godziną wejścia. Koloseum i Galeria Borghese wyprzedają się w sezonie na kilka tygodni do przodu, a do Muzeów Watykańskich bez biletu online czeka się nawet kilka godzin.",
+    "Zasada jest prosta: jeśli na oficjalnej stronie są jeszcze miejsca, to zwykle najtaniej. Pośrednicy są drożsi, ale mają własne pule biletów, bezpłatne anulowanie i często audioprzewodnik lub przewodnika w cenie. Przy każdej atrakcji pokazujemy jedno i drugie."
+  ],
+  "transfer": "Z lotniska Fiumicino do centrum jedzie pociąg Leonardo Express (ok. 32 minuty do stacji Termini), z Ciampino autobusy. Prywatny transfer opłaca się przy przylocie w nocy, z dziećmi albo w 3-4 osoby.",
+  "pass": "Karta miejska (np. Go City Rome) ma sens, gdy w 2-3 dni chcesz zobaczyć kilka płatnych atrakcji. Policz: zsumuj ceny biletów, które i tak kupisz, i porównaj z ceną karty. Przy jednej czy dwóch atrakcjach dziennie zwykle wychodzi taniej kupować osobno.",
+  "faq": [
+    { "q": "Ile wcześniej kupić bilety do atrakcji w Rzymie?", "a": "Koloseum i Galerię Borghese najlepiej rezerwować od razu, gdy ruszy sprzedaż (Koloseum otwiera ją 30 dni przed wizytą). Watykan i Panteon zwykle wystarczy kilka dni wcześniej, poza świętami i szczytem sezonu." },
+    { "q": "Czy bilety u pośredników są droższe?", "a": "Zwykle tak, bo w cenie jest marża i dodatki (anulowanie, audioprzewodnik, przewodnik). Gdy oficjalne bilety są wyprzedane, pośrednik bywa jedyną opcją na wybrany dzień." },
+    { "q": "Kiedy wejście jest bezpłatne?", "a": "W pierwszą niedzielę miesiąca bezpłatne są m.in. Koloseum i Panteon, a w ostatnią niedzielę miesiąca Muzea Watykańskie. Spodziewaj się wtedy dużych kolejek." }
+  ]
+}

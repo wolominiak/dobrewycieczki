@@ -1,0 +1,27 @@
+{
+  "slug": "panteon",
+  "name": "Panteon",
+  "alt": "Pantheon, Santa Maria ad Martyres",
+  "city": "rzym",
+  "category": "zabytki",
+  "lead": "Od 1 lipca 2026 bilet do Panteonu kosztuje 7 €. To jedna z najtańszych dużych atrakcji Rzymu, więc pośrednika opłaca się wybrać tylko dla przewodnika.",
+  "duration": "30-45 minut",
+  "official": { "price": 7, "note": "bilet normalny, ulgowy 2 € dla obywateli UE w wieku 18-25 lat, poniżej 18 lat bezpłatnie", "url": "https://direzionemuseiroma.cultura.gov.it/en/pantheon", "checked": "2026-11" },
+  "free": "Pierwsza niedziela miesiąca, osoby poniżej 18 lat, uczestnicy mszy",
+  "body": [
+    "Panteon jest płatny dla turystów od 2023 roku, a od lipca 2026 bilet normalny podrożał z 5 do 7 €. Wejście jest na godzinę, bilety kupisz w oficjalnym systemie lub w kasie na miejscu.",
+    "Oferty pośredników to głównie zwiedzanie z przewodnikiem albo bilet z audioprzewodnikiem. Przy tak niskiej cenie oficjalnej dopłacasz tu za opowieść, a nie za samo wejście."
+  ],
+  "tips": [
+    "Wieczorem bywa spokojniej niż w środku dnia.",
+    "Panteon łatwo połączyć ze spacerem do Fontanny di Trevi i Piazza Navona."
+  ],
+  "offers": [
+    { "source": "gyg", "type": "wycieczka", "title": "Panteon z przewodnikiem", "query": "Panteon Rzym przewodnik", "perks": ["przewodnik"] },
+    { "source": "tiqets", "type": "bilet", "title": "Bilet z audioprzewodnikiem", "query": "Panteon", "perks": ["audioprzewodnik"] },
+    { "source": "wegotrip", "type": "audio", "title": "Audiospacer po centrum Rzymu", "query": "Pantheon", "perks": ["zwiedzanie we własnym tempie"] }
+  ],
+  "faq": [
+    { "q": "Ile kosztuje wejście do Panteonu?", "a": "Od 1 lipca 2026 bilet normalny kosztuje 7 €. Ulgowy 2 € przysługuje obywatelom UE w wieku 18-25 lat, a osoby poniżej 18 lat wchodzą bezpłatnie." }
+  ]
+}

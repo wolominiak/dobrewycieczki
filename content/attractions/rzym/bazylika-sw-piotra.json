@@ -1,0 +1,29 @@
+{
+  "slug": "bazylika-sw-piotra",
+  "name": "Bazylika św. Piotra i kopuła",
+  "alt": "San Pietro, kopuła Michała Anioła",
+  "city": "rzym",
+  "category": "widoki",
+  "lead": "Wejście do bazyliki jest bezpłatne. Płaci się za wejście na kopułę i za wycieczki z przewodnikiem albo wejście bez kolejki.",
+  "duration": "1,5-2 godziny z kopułą",
+  "free": "Wejście do bazyliki jest bezpłatne, kolejka do kontroli bezpieczeństwa bywa długa",
+  "body": [
+    "Do samej bazyliki wchodzi się za darmo, ale kolejka do bramek na Placu św. Piotra potrafi zająć ponad godzinę. Wejście na kopułę jest płatne: część trasy można pokonać windą, potem i tak zostaje kilkaset schodów.",
+    "Pośrednicy sprzedają wycieczki z przewodnikiem i wejściem bez kolejki, często w pakiecie z kopułą. Warto, jeśli masz mało czasu."
+  ],
+  "tips": [
+    "Przyjdź tuż po otwarciu. Kolejka rośnie z każdą godziną.",
+    "Kopuła to wąskie, pochyłe przejścia. Nie dla osób z klaustrofobią.",
+    "Obowiązuje skromny ubiór: zakryte ramiona i kolana."
+  ],
+  "offers": [
+    { "source": "gyg", "type": "wycieczka", "title": "Bazylika z przewodnikiem i wejściem na kopułę", "query": "Bazylika św. Piotra kopuła", "perks": ["przewodnik", "kopuła"] },
+    { "source": "gyg", "type": "wycieczka", "title": "Bazylika i groty z przewodnikiem po polsku", "query": "Bazylika św. Piotra po polsku", "perks": ["polski"] },
+    { "source": "tiqets", "type": "bilet", "title": "Bilety z audioprzewodnikiem", "query": "Bazylika św. Piotra" },
+    { "source": "klook", "type": "wycieczka", "title": "Wycieczki do Bazyliki św. Piotra", "query": "St Peter's Basilica" }
+  ],
+  "faq": [
+    { "q": "Czy wejście do Bazyliki św. Piotra jest płatne?", "a": "Nie, wejście do bazyliki jest bezpłatne. Płatne jest wejście na kopułę oraz wycieczki z przewodnikiem." },
+    { "q": "Czy z Kaplicy Sykstyńskiej można przejść do bazyliki?", "a": "Przejście bywa dostępne dla grup z przewodnikiem. Przy zwykłym bilecie do Muzeów trzeba wyjść i stanąć w kolejce na placu." }
+  ]
+}

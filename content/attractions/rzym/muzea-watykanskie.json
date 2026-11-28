@@ -1,0 +1,32 @@
+{
+  "slug": "muzea-watykanskie",
+  "name": "Muzea Watykańskie i Kaplica Sykstyńska",
+  "alt": "Watykan, Musei Vaticani, Kaplica Sykstyńska",
+  "city": "rzym",
+  "category": "muzea",
+  "lead": "Bilet do Muzeów Watykańskich obejmuje Kaplicę Sykstyńską. Online kosztuje 25 €, a bez rezerwacji w sezonie stoi się w kolejce nawet kilka godzin.",
+  "duration": "3-4 godziny",
+  "official": { "price": 25, "note": "20 € + 5 € opłaty za rezerwację online, z wejściem do Kaplicy Sykstyńskiej", "url": "https://tickets.museivaticani.va/", "checked": "2026-11" },
+  "free": "Ostatnia niedziela miesiąca (rano, bardzo duże kolejki)",
+  "body": [
+    "Muzea to kilka kilometrów korytarzy, a Kaplica Sykstyńska jest na końcu trasy. Bilet jest ważny tylko w dniu wizyty i nie podlega zwrotowi, jeśli kupisz go na oficjalnej stronie.",
+    "Pośrednicy sprzedają bilety z bezpłatnym anulowaniem albo zwiedzanie z przewodnikiem. Przy wycieczkach z przewodnikiem często da się też przejść z Kaplicy Sykstyńskiej prosto do Bazyliki św. Piotra."
+  ],
+  "tips": [
+    "Wybierz pierwszą godzinę wejścia albo popołudnie. Najtłoczniej jest między 10 a 13.",
+    "Ubiór: zakryte ramiona i kolana, inaczej możesz nie wejść.",
+    "W Kaplicy Sykstyńskiej nie wolno robić zdjęć."
+  ],
+  "offers": [
+    { "source": "gyg", "type": "bilet", "title": "Bilet z wejściem bez kolejki", "query": "Muzea Watykańskie bilet", "perks": ["bezpłatne anulowanie"] },
+    { "source": "gyg", "type": "wycieczka", "title": "Watykan z przewodnikiem po polsku", "query": "Watykan przewodnik po polsku", "perks": ["przewodnik", "polski"] },
+    { "source": "tiqets", "type": "bilet", "title": "Bilety mobilne do Muzeów Watykańskich", "query": "Muzea Watykańskie", "perks": ["bilet w telefonie"] },
+    { "source": "klook", "type": "bilet", "title": "Bilety i wycieczki po Watykanie", "query": "Vatican Museums" },
+    { "source": "wegotrip", "type": "audio", "title": "Audioprzewodnik po Watykanie", "query": "Vatican", "perks": ["zwiedzanie we własnym tempie"] }
+  ],
+  "faq": [
+    { "q": "Ile kosztuje bilet do Muzeów Watykańskich?", "a": "Bilet normalny to 20 €, przy rezerwacji online dochodzi 5 € (razem 25 €). Kaplica Sykstyńska jest w cenie." },
+    { "q": "Czy można odwołać bilet do Watykanu?", "a": "Oficjalnych biletów nie można zwrócić. Jeśli plany mogą się zmienić, wybierz ofertę pośrednika z bezpłatnym anulowaniem." }
+  ],
+  "guide": "https://lecimynawakacje.pl/wakacje/wlochy/atrakcje/muzea-watykanskie-i-kaplica-sykstynska/"
+}

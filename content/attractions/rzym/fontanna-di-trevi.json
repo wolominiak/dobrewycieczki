@@ -1,0 +1,27 @@
+{
+  "slug": "fontanna-di-trevi",
+  "name": "Fontanna di Trevi",
+  "alt": "Trevi",
+  "city": "rzym",
+  "category": "zabytki",
+  "lead": "Od lutego 2026 podejście do samej fontanny kosztuje 2 €. Plac jest nadal otwarty, a fontannę można oglądać z daleka za darmo.",
+  "duration": "15-30 minut",
+  "official": { "price": 2, "note": "opłata za wejście do strefy przy niecce fontanny, codziennie 9:00-22:00", "url": "https://www.turismoroma.it/en/news/trevi-fountain-new-entry-fee-one-romes-symbols", "checked": "2026-11" },
+  "free": "Oglądanie z placu, mieszkańcy Rzymu, dzieci do 5 lat",
+  "body": [
+    "Opłata dotyczy tylko schodów prowadzących do niecki, czyli miejsca, z którego wrzuca się monetę. Bilet kupisz online, w punktach informacji turystycznej albo na miejscu kartą.",
+    "Fontanna di Trevi to raczej punkt na spacerze niż osobna atrakcja. Najczęściej trafia do wycieczek pieszych po centrum Rzymu, razem z Panteonem i Piazza Navona."
+  ],
+  "tips": [
+    "Wcześnie rano i późnym wieczorem jest znacznie luźniej.",
+    "Opłata obowiązuje od 9 do 22. Poza tymi godzinami wejście jest bez biletu."
+  ],
+  "offers": [
+    { "source": "gyg", "type": "wycieczka", "title": "Spacer po centrum: Trevi, Panteon, Piazza Navona", "query": "Rzym spacer Fontanna di Trevi", "perks": ["przewodnik"] },
+    { "source": "gyg", "type": "wycieczka", "title": "Rzym nocą z przewodnikiem po polsku", "query": "Rzym nocą po polsku", "perks": ["polski"] },
+    { "source": "wegotrip", "type": "audio", "title": "Audiospacer po placach i fontannach Rzymu", "query": "Trevi", "perks": ["zwiedzanie we własnym tempie"] }
+  ],
+  "faq": [
+    { "q": "Czy wejście do Fontanny di Trevi jest płatne?", "a": "Od lutego 2026 podejście do niecki fontanny kosztuje 2 € (codziennie 9:00-22:00). Z placu można ją oglądać bezpłatnie." }
+  ]
+}

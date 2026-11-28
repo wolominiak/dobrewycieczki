@@ -1,0 +1,17 @@
+{
+  "gygPartnerId": "JIO7LWL",
+  "gygCmp": "dobrewycieczki",
+  "travelpayouts": {
+    "marker": "219652",
+    "trs": "608130",
+    "_info": "Program bez campaign_id i p jest ukryty na stronie. Wklej link z panelu Travelpayouts (Generate links), a z niego weź campaign_id i p.",
+    "programs": {
+      "tiqets": { "campaign_id": "89", "p": "2074", "home": "https://www.tiqets.com/pl/" },
+      "klook": { "campaign_id": "", "p": "", "home": "https://www.klook.com/en-US/" },
+      "gocity": { "campaign_id": "", "p": "", "home": "https://gocity.com/en/" },
+      "wegotrip": { "campaign_id": "", "p": "", "home": "https://wegotrip.com/" },
+      "welcomepickups": { "campaign_id": "", "p": "", "home": "https://www.welcomepickups.com/" },
+      "kkday": { "campaign_id": "", "p": "", "home": "https://www.kkday.com/" }
+    }
+  }
+}
