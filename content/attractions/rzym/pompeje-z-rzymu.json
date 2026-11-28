@@ -15,13 +15,47 @@
     "Jeśli masz czas na jeden nocleg w Neapolu, zwiedzisz Pompeje bez pośpiechu."
   ],
   "offers": [
-    { "source": "gyg", "type": "wycieczka", "title": "Pompeje z Rzymu z transportem i przewodnikiem", "query": "Pompeje z Rzymu", "perks": ["transport", "przewodnik"] },
-    { "source": "gyg", "type": "wycieczka", "title": "Pompeje i Wezuwiusz z Rzymu", "query": "Pompeje Wezuwiusz z Rzymu", "perks": ["transport"] },
-    { "source": "klook", "type": "wycieczka", "title": "Wycieczki do Pompejów z Rzymu", "query": "Pompeii from Rome" },
-    { "source": "wegotrip", "type": "audio", "title": "Audioprzewodnik po Pompejach", "query": "Pompeii", "perks": ["zwiedzanie we własnym tempie"] }
+    {
+      "source": "gyg",
+      "type": "wycieczka",
+      "title": "Pompeje z Rzymu z transportem i przewodnikiem",
+      "query": "Pompeje z Rzymu",
+      "perks": [
+        "transport",
+        "przewodnik"
+      ],
+      "url": "https://www.getyourguide.com/rome-l33/day-trips-tc360/pompeii-archaeological-site-tl685/"
+    },
+    {
+      "source": "gyg",
+      "type": "wycieczka",
+      "title": "Pompeje i Wezuwiusz z Rzymu",
+      "query": "Pompeje Wezuwiusz z Rzymu",
+      "perks": [
+        "transport"
+      ]
+    },
+    {
+      "source": "klook",
+      "type": "wycieczka",
+      "title": "Wycieczki do Pompejów z Rzymu",
+      "query": "Pompeii from Rome"
+    },
+    {
+      "source": "wegotrip",
+      "type": "audio",
+      "title": "Audioprzewodnik po Pompejach",
+      "query": "Pompeii",
+      "perks": [
+        "zwiedzanie we własnym tempie"
+      ]
+    }
   ],
   "faq": [
-    { "q": "Ile trwa wycieczka do Pompejów z Rzymu?", "a": "Zorganizowane wycieczki trwają zwykle ok. 12 godzin, z czego większość to dojazd. Na samo zwiedzanie Pompejów zostaje 2-3 godziny." }
+    {
+      "q": "Ile trwa wycieczka do Pompejów z Rzymu?",
+      "a": "Zorganizowane wycieczki trwają zwykle ok. 12 godzin, z czego większość to dojazd. Na samo zwiedzanie Pompejów zostaje 2-3 godziny."
+    }
   ],
   "guide": "https://lecimynawakacje.pl/wakacje/wlochy/atrakcje/pompeje/"
 }

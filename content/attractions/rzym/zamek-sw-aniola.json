@@ -15,11 +15,37 @@
     "Do zamku prowadzi Most Aniołów, jedno z najładniejszych miejsc na zdjęcia w Rzymie."
   ],
   "offers": [
-    { "source": "gyg", "type": "bilet", "title": "Bilet bez kolejki z audioprzewodnikiem", "query": "Zamek św. Anioła bilet", "perks": ["audioprzewodnik", "bezpłatne anulowanie"] },
-    { "source": "tiqets", "type": "bilet", "title": "Bilet z aplikacją z audioprzewodnikiem", "query": "Castel Sant'Angelo", "perks": ["audioprzewodnik"] },
-    { "source": "klook", "type": "bilet", "title": "Bilety do Zamku św. Anioła", "query": "Castel Sant'Angelo" }
+    {
+      "source": "gyg",
+      "type": "bilet",
+      "title": "Bilet bez kolejki z audioprzewodnikiem",
+      "query": "Zamek św. Anioła bilet",
+      "perks": [
+        "audioprzewodnik",
+        "bezpłatne anulowanie"
+      ],
+      "url": "https://www.getyourguide.com/castel-sant-angelo-l2902/"
+    },
+    {
+      "source": "tiqets",
+      "type": "bilet",
+      "title": "Bilet z aplikacją z audioprzewodnikiem",
+      "query": "Castel Sant'Angelo",
+      "perks": [
+        "audioprzewodnik"
+      ]
+    },
+    {
+      "source": "klook",
+      "type": "bilet",
+      "title": "Bilety do Zamku św. Anioła",
+      "query": "Castel Sant'Angelo"
+    }
   ],
   "faq": [
-    { "q": "Czy Zamek św. Anioła jest połączony z Watykanem?", "a": "Tak, korytarz Passetto di Borgo łączył zamek z Watykanem i służył papieżom jako droga ucieczki. Zwykle nie jest dostępny w standardowym bilecie." }
+    {
+      "q": "Czy Zamek św. Anioła jest połączony z Watykanem?",
+      "a": "Tak, korytarz Passetto di Borgo łączył zamek z Watykanem i służył papieżom jako droga ucieczki. Zwykle nie jest dostępny w standardowym bilecie."
+    }
   ]
 }

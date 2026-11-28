@@ -6,7 +6,12 @@
   "category": "muzea",
   "lead": "Bernini i Caravaggio w jednym niewielkim pałacu. Rezerwacja jest obowiązkowa, wejście na dwugodzinne tury, a bilety znikają szybko.",
   "duration": "2 godziny (stały czas wizyty)",
-  "official": { "price": 18, "note": "16 € + 2 € obowiązkowej rezerwacji, wejście na 2-godzinną turę", "url": "https://galleriaborghese.cultura.gov.it/en/", "checked": "2026-11" },
+  "official": {
+    "price": 18,
+    "note": "16 € + 2 € obowiązkowej rezerwacji, wejście na 2-godzinną turę",
+    "url": "https://galleriaborghese.cultura.gov.it/en/",
+    "checked": "2026-11"
+  },
   "free": "Pierwsza niedziela miesiąca, nadal z rezerwacją i opłatą 2 €",
   "body": [
     "Do Galerii Borghese nie da się wejść bez rezerwacji. Zwiedza się w turach po dwie godziny, a liczba osób w każdej jest ograniczona, dlatego to często pierwsza wyprzedana atrakcja Rzymu.",
@@ -17,13 +22,46 @@
     "Po zwiedzaniu przejdź się po parku Villa Borghese i na taras Pincio."
   ],
   "offers": [
-    { "source": "gyg", "type": "bilet", "title": "Bilet z gwarantowaną godziną wejścia", "query": "Galeria Borghese bilet", "perks": ["bezpłatne anulowanie"] },
-    { "source": "gyg", "type": "wycieczka", "title": "Galeria Borghese z przewodnikiem", "query": "Galeria Borghese przewodnik", "perks": ["przewodnik"] },
-    { "source": "tiqets", "type": "bilet", "title": "Bilety mobilne do Galerii Borghese", "query": "Galeria Borghese" },
-    { "source": "klook", "type": "bilet", "title": "Bilety do Galerii Borghese", "query": "Borghese Gallery" }
+    {
+      "source": "gyg",
+      "type": "bilet",
+      "title": "Bilet z gwarantowaną godziną wejścia",
+      "query": "Galeria Borghese bilet",
+      "perks": [
+        "bezpłatne anulowanie"
+      ],
+      "url": "https://www.getyourguide.com/borghese-gallery-l3271/"
+    },
+    {
+      "source": "gyg",
+      "type": "wycieczka",
+      "title": "Galeria Borghese z przewodnikiem",
+      "query": "Galeria Borghese przewodnik",
+      "perks": [
+        "przewodnik"
+      ]
+    },
+    {
+      "source": "tiqets",
+      "type": "bilet",
+      "title": "Bilety mobilne do Galerii Borghese",
+      "query": "Galeria Borghese"
+    },
+    {
+      "source": "klook",
+      "type": "bilet",
+      "title": "Bilety do Galerii Borghese",
+      "query": "Borghese Gallery"
+    }
   ],
   "faq": [
-    { "q": "Ile kosztuje bilet do Galerii Borghese?", "a": "Oficjalnie 16 € plus obowiązkowe 2 € rezerwacji, razem 18 €. Ostatnia tura dnia bywa tańsza." },
-    { "q": "Czy można wejść bez rezerwacji?", "a": "Nie. Rezerwacja jest obowiązkowa także dla osób z biletem bezpłatnym." }
+    {
+      "q": "Ile kosztuje bilet do Galerii Borghese?",
+      "a": "Oficjalnie 16 € plus obowiązkowe 2 € rezerwacji, razem 18 €. Ostatnia tura dnia bywa tańsza."
+    },
+    {
+      "q": "Czy można wejść bez rezerwacji?",
+      "a": "Nie. Rezerwacja jest obowiązkowa także dla osób z biletem bezpłatnym."
+    }
   ]
 }
